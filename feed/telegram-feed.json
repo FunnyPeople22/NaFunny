@@ -1,6 +1,6 @@
 {
   "version": "2.0-feed-engine",
-  "updatedAt": "2026-11-29T01:37:24.007Z",
+  "updatedAt": "2026-11-29T09:24:21.697Z",
   "source": "t.me/s public channel pages",
   "limitPerChannel": 2,
   "channels": [
@@ -41,7 +41,7 @@
       "text": "Как по мне, взлом Тоннеля - был лишь вопросом времени, ибо нечего было в соло танчить \"общеустановленные комиссии\" для МП.  https://t.me/TonNewbie/3292  @TonNewbie\n\nЛегендарный Иранец 🆓Mr.Freeman продал свой маркетплейс 🔄Tonnel и написал прощальное письмо:\nДля всего есть свое время... Время рождаться и время умирать; время расти и время отдыхать; время мира и время войны.\n\nTonnel не является исключением. Я вложил часть себя в создание этого проекта, и я думаю, что пришло время мне завершить его.\n\nВ последние несколько месяцев мои проекты подвергались атакам хакеров, которые пытались найти способ украсть средства пользователей. Мне повезло, что ваши средства не были украдены, а был взломан только мой личный кошелек.\n\nВ любом случае, мы все знали, что находимся в туннеле, и теперь мы знаем, что свет в конце этого туннеля – это не свобода, а, скорее всего, свет приближающегося поезда, и мне нужно помочь вам выбраться.\n\nЯ решил закрыть Tonnel Marketplace. Я больше не могу, как морально, так и финансово, поддерживать работу Tonnel Marketplace, и мне необходимо передать ответственность другому маркетплейсу.\n\nMRKT станет хранителем ваших средств и активов, которые находились в Tonnel Marketplace. Я передаю ваши активы и средства им, чтобы вы в скором времени получили доступ к своим ресурсам.\n\nЯ верю, что благодаря сотрудничеству с MRKT, переход пройдет гладко, и вы сможете продолжить свои операции по обмену подарками на MRKT.\n\nПожалуйста, дождитесь дальнейших объявлений, и я приношу свои извинения за то, что вас подвел.\n\n@TonNewbie (https://t.me/TonNewbie)",
       "image": "https://cdn4.telesco.pe/file/WNy8hBp41ZIwY7XerRKbcPl18PCAn9hC13IDT_g76JvTHaI0p_YGIf_Ja8NG8DcUS1szyqXjSS6SEQ5hiB9o3EUCjjZL10bYz1-aEyvrHESdoBD-Db-psE1OWhJeDuPM84qT-3ikoHzcW5n7dwrjQQaw8dGVEtx0VVVQ5OevXTdHsLfiKGl2n_4PCiDDKY51K_saI9oYK05MGQkoJYWLGQNH1TFGUsv6dXS2OGQlaqVzL8bUyLU5aXOgtTQOe_r-c6pu-i6oaW_NvzNHZFQj71-WqHqpQJB6fpqMVrSynTrzFbyA4Ul_TzY7VSCEtuc_X-OUX5lLwolvQEAEhMbegg.jpg",
       "date": "2026-11-27T08:44:28+00:00",
-      "views": "956",
+      "views": "977",
       "url": "https://t.me/TonNewbie/3446"
     },
     {
@@ -53,9 +53,18 @@
       "text": "Как по мне, взлом Тоннеля - был лишь вопросом времени, ибо нечего было в соло танчить \"общеустановленные комиссии\" для МП.\nhttps://t.me/TonNewbie/3292\n\n@TonNewbie (https://t.me/TonNewbie)\n😢3🕊1🫡1",
       "image": "https://cdn4.telesco.pe/file/WNy8hBp41ZIwY7XerRKbcPl18PCAn9hC13IDT_g76JvTHaI0p_YGIf_Ja8NG8DcUS1szyqXjSS6SEQ5hiB9o3EUCjjZL10bYz1-aEyvrHESdoBD-Db-psE1OWhJeDuPM84qT-3ikoHzcW5n7dwrjQQaw8dGVEtx0VVVQ5OevXTdHsLfiKGl2n_4PCiDDKY51K_saI9oYK05MGQkoJYWLGQNH1TFGUsv6dXS2OGQlaqVzL8bUyLU5aXOgtTQOe_r-c6pu-i6oaW_NvzNHZFQj71-WqHqpQJB6fpqMVrSynTrzFbyA4Ul_TzY7VSCEtuc_X-OUX5lLwolvQEAEhMbegg.jpg",
       "date": "2026-11-27T08:40:48+00:00",
-      "views": "979",
+      "views": "997",
       "url": "https://t.me/TonNewbie/3445"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "channel": "NaFunny",
+      "message": "@NaFunny: Telegram returned an older cached page. Existing max id 2213, fetched max id 2212. Keeping existing posts."
+    },
+    {
+      "channel": "NaFunny",
+      "message": "Kept previous @NaFunny posts because the current fetch returned no usable posts."
+    }
+  ]
 }
