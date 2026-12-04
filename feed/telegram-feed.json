@@ -1,6 +1,6 @@
 {
   "version": "2.0-feed-engine",
-  "updatedAt": "2026-12-03T10:43:12.732Z",
+  "updatedAt": "2026-12-04T06:59:59.414Z",
   "source": "t.me/s public channel pages",
   "limitPerChannel": 2,
   "channels": [
@@ -9,28 +9,40 @@
   ],
   "posts": [
     {
-      "id": "NaFunny/2229",
+      "id": "NaFunny/2238",
       "channel": "NaFunny",
       "channelTitle": "NaFunny",
       "channelIcon": "🎮",
       "channelDescription": "Streams, community and creator updates",
       "text": "",
-      "image": "https://cdn4.telesco.pe/file/CiK_XfOGtEHL7662i1F6D4AOsSpXoX5KDMDBlYjzFQjUQHPz6iHL9CbhZiQp6VuovDAFqfO5FdwzBcqtg6An8lqO3ViKafzSnPawvWzh2vZKiwqqd-DQ8dI6-s7MwvAZi58zyNvBrPG6lkw50zY3viTq65ya6WN4RngazRubuolzB41d2puBbZ-ebjs2yW8TjOazTnqgTbYEJS-PePJrjqsVH-yLz25c0THVqRTtS50QJaBPL38_Ib1Z9zbRV8YyvkTP76XqfrrbghcrRpkzf_Un6rkXvb0_62wJNGOVa267fSh6O98HZj8EFHnPoTSss4z8EQr-QNXalGVxdclkcA.jpg",
-      "date": "2026-12-03T05:33:52+00:00",
-      "views": "9",
-      "url": "https://t.me/NaFunny/2229"
+      "image": "https://cdn4.telesco.pe/file/BzTxFNWAMG6HuHPRlEY_MyGVi-g6ZFtTY5O_wXndXD8h1I_Zas-J7HjTGu_7eMvTNdjmc4HGtMuWHKyJD6L7Xg7QQ_s-tuXbprtGU9kNSeH9foNTepHPKBF3WwrrWtCmqnVsq4xCb1cd-_ZGG97mGSGUyJ-zbqAdYdXCxv2k4S0saNA-m6Lijl8GnVkR9FtYPXmwO1BCWYwga4CbD7K5UML-M7YMM8r_JTV3sD78bEr-JTLe3jRUkO_YDLWCLIFzxnoEWhZCQCE4lV7jU90BOVj9NpG7sCmSl1yXHC1NA1rZCdHmsFKIqA8BIQp8jejkWDrOkMiTCk7GHouFnI2gGQ.jpg",
+      "date": "2026-12-04T06:11:32+00:00",
+      "views": "7",
+      "url": "https://t.me/NaFunny/2238"
     },
     {
-      "id": "NaFunny/2227",
+      "id": "NaFunny/2237",
       "channel": "NaFunny",
       "channelTitle": "NaFunny",
       "channelIcon": "🎮",
       "channelDescription": "Streams, community and creator updates",
-      "text": "",
-      "image": "https://cdn4.telesco.pe/file/CiK_XfOGtEHL7662i1F6D4AOsSpXoX5KDMDBlYjzFQjUQHPz6iHL9CbhZiQp6VuovDAFqfO5FdwzBcqtg6An8lqO3ViKafzSnPawvWzh2vZKiwqqd-DQ8dI6-s7MwvAZi58zyNvBrPG6lkw50zY3viTq65ya6WN4RngazRubuolzB41d2puBbZ-ebjs2yW8TjOazTnqgTbYEJS-PePJrjqsVH-yLz25c0THVqRTtS50QJaBPL38_Ib1Z9zbRV8YyvkTP76XqfrrbghcrRpkzf_Un6rkXvb0_62wJNGOVa267fSh6O98HZj8EFHnPoTSss4z8EQr-QNXalGVxdclkcA.jpg",
-      "date": "2026-12-03T05:29:08+00:00",
+      "text": "〰️Первая карта\n\nПредикт Lynx ❌",
+      "image": "https://cdn4.telesco.pe/file/bfV2HsNuxr7oKIRBqP5BAMt1XTJQXA_YAOyYXALiA1W4uLPa5maokw2Y6QgkFWrcr1KSTv2GbDqskpOQVzExFVDUPitB4YE1r7OZA48UAAADt66NfchesfFQU_A5jPlWgUyHsv2mwkHP-ZsMhnhX__3StG2mtFf2D2x_pUPqa3Pdkb1wLYG6FYPYNs4sSXF-zZTqODE4XJvgWgtk63yDAvop99uJV49hXcItCY2e3ghFDP_649DN7VS-RFBK8zxq9VjjR0spf-2Z3yCHQLsOvdMHbh_c_WUgBk-6SY2grD0OnbuK4qTQwHb_blhOAVHUr-FoOkULFfnrMPgTQFzcJg.jpg",
+      "date": "2026-12-03T14:59:22+00:00",
       "views": "12",
-      "url": "https://t.me/NaFunny/2227"
+      "url": "https://t.me/NaFunny/2237"
+    },
+    {
+      "id": "TonNewbie/3452",
+      "channel": "TonNewbie",
+      "channelTitle": "TonNewbie",
+      "channelIcon": "💎",
+      "channelDescription": "TON / GRAM, crypto news and market notes",
+      "text": "",
+      "image": "https://cdn4.telesco.pe/file/hsnOWHPi_81lvs1MPYZEDeqeCME0AgbuWPNEOxHDdj8m-QhD7A4pLFFXcGFOFCMiy0NQx8sZdb5UbWGf3bSRbuTf9MHe_hJtiUrS2I-WiQaB_qjJJfwE-aLCQt_AFEH0TBfxzL7JNbzRlaNpyZ86E_5d80DUnyzAkbNQouS_lOInFENRBWxN8Af4nma3Y_H8PuFoK_EZy2rRtdqeTzpskMY38SOwW-dTiOMOouCsDsG7JU32d8zEmIXCGCZdolMlnvT1octzAC8mnPeVekbEDyjX0QzTePc3dOp_n3zdlGzxxcSnM10YcyphGzw4qtxMZFIGIeishQG29ULJ_TXIHA.jpg",
+      "date": "2026-12-04T06:51:31+00:00",
+      "views": "123",
+      "url": "https://t.me/TonNewbie/3452"
     },
     {
       "id": "TonNewbie/3451",
@@ -39,22 +51,10 @@
       "channelIcon": "💎",
       "channelDescription": "TON / GRAM, crypto news and market notes",
       "text": "Улыбнуло=))\nКак есть 😃\n\nhttps://t.me/boltgod/2797\n\n@TonNewbie (https://t.me/TonNewbie)",
-      "image": "https://cdn4.telesco.pe/file/ns_12OzRfR5EN-WItQhJGLeXcoZlVP2o2V99NjDJCQ22Nzribk5ENSOWCgcmnfWmolKBRvw-YF26m0HcuCamRtw-JwLhg8jGrBVTjLpZZN3CQA89ZRSksl2nAkewYnB7F0HFJOJyqVv6ZRdmo9CZxy8nLFgZ1aBaARSVkcunftj-_OqYZHHD9JdVe2d8LN4ZOEJD3AJ95Zy-C__6utmR412Ix0fhSUYzsgruWnedTUM0nr1G6CwADO2Tn8g7kN4QXI0O7RAFRi2FliM8fmWYwns4VRi0KN3zQwxsXLZAnGJBpFnZlZxF3gTL9zzX1swALRwOS6QG9oMQnlPviBM5WQ",
+      "image": "https://cdn4.telesco.pe/file/TppTKHRWVGuhgZEXq-NwDY-VsCWcy9D8Sa2fi8l21cJWr_0nCf2Lf2L0p9VQ7u3-Jwuj_h0utC_SoPSIo1YJHXHHVOIQO3bfCOic61cc3NsD_JSZo4dpcuQZp3j0Xbp_lZTkRsv9b1R5DMnrdZtWPsBnDNG8IZjNRNMo92MADANs0-oazALTnq-vGlwYiaiGZ2NbQH5xFT2pJAKdDFjLByNQG9duqgg9B86CTyc97n1zghrqsPXUqNG1MraCeccw9fX5DahLZVPVLHCQqDMU9AlzpJy3CMKn6G1GZGr_BREpsW0u9vw9cXK4C-ppftap3Odn8Qur-YvY52VA9g8gNw",
       "date": "2026-12-03T05:01:08+00:00",
-      "views": "592",
+      "views": "856",
       "url": "https://t.me/TonNewbie/3451"
-    },
-    {
-      "id": "TonNewbie/3450",
-      "channel": "TonNewbie",
-      "channelTitle": "TonNewbie",
-      "channelIcon": "💎",
-      "channelDescription": "TON / GRAM, crypto news and market notes",
-      "text": "PD анонсировал ленту новостей - Newsfeed, созданную для органического роста вашего ТГ канала\n\nЗапуск после конференции\n\n@TonNewbie (https://t.me/TonNewbie)\n❤5👌3",
-      "image": "https://cdn4.telesco.pe/file/hsnOWHPi_81lvs1MPYZEDeqeCME0AgbuWPNEOxHDdj8m-QhD7A4pLFFXcGFOFCMiy0NQx8sZdb5UbWGf3bSRbuTf9MHe_hJtiUrS2I-WiQaB_qjJJfwE-aLCQt_AFEH0TBfxzL7JNbzRlaNpyZ86E_5d80DUnyzAkbNQouS_lOInFENRBWxN8Af4nma3Y_H8PuFoK_EZy2rRtdqeTzpskMY38SOwW-dTiOMOouCsDsG7JU32d8zEmIXCGCZdolMlnvT1octzAC8mnPeVekbEDyjX0QzTePc3dOp_n3zdlGzxxcSnM10YcyphGzw4qtxMZFIGIeishQG29ULJ_TXIHA.jpg",
-      "date": "2026-12-02T12:18:48+00:00",
-      "views": "891",
-      "url": "https://t.me/TonNewbie/3450"
     }
   ],
   "errors": []
