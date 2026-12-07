@@ -1,6 +1,6 @@
 {
   "version": "2.0-feed-engine",
-  "updatedAt": "2026-12-07T09:55:42.876Z",
+  "updatedAt": "2026-12-07T22:47:23.033Z",
   "source": "t.me/s public channel pages",
   "limitPerChannel": 2,
   "channels": [
@@ -15,9 +15,9 @@
       "channelIcon": "🎮",
       "channelDescription": "Streams, community and creator updates",
       "text": "",
-      "image": "https://cdn4.telesco.pe/file/qhkkVkr8YG9SlIHmtrOFPqUvA_ApUsBBdf60yV8s35G30QQHl3CVcN218i2rb20tjBOOY-3ycjiStzLC0J0-WEmOIP-hnaoN3vLwVpNgXocDOg5c9xLLbA8FbU62hNLYQfwWnxVGHTR0RqhyFCFPeGxmWOSSjpwg2cuqx5cVaUNdgKal1Kc-xnGOkog-I5ganbVTedg5TKQL-11y_xjJOdXdRgqdIvPQH4nRECoXRuqeSwlgpC17rOrkXuxU9X9gxjVGJH4c9Pokf0T4RHxwzwDumnsY0w3_MeW6XH5YZIbGUTCztmuBRPNsEJj854ZliGWIHwMtdP0O-0wRaQyY_A.jpg",
+      "image": "https://cdn4.telesco.pe/file/J0wqA5o0N6TSrcFnrnLj-eXD9cgnAZ-sqsenlwT2T_LiK_Us3uoZtdahxyv1_CtFVuntZ2axnm2Yb859io0_ufkTlVeNxQpbe_xKoIaQbTa6sIwWnPMfHKZ79lYSKR6sGwVL76UlJncFDMFzpHtBc9aOhuemLl-XnjHbacW5JRVdT0u-JUW7z5_xS2ueV6jbKcN27Lun5e_QCIQ1vdGnL56FqudgpEO7s1U-vUBiI7Izh85Eq0Y93PJaHNZAjm0x5oIBAs5KEPb7LIoavh5RwmQI65eK5PoL4WZqy7HIuK6FE9oFg900YIMO6qLvXM7Zb9eiberJ72ggNu-gg2PTKQ.jpg",
       "date": "2026-12-07T09:01:54+00:00",
-      "views": "8",
+      "views": "14",
       "url": "https://t.me/NaFunny/2252"
     },
     {
@@ -27,10 +27,22 @@
       "channelIcon": "🎮",
       "channelDescription": "Streams, community and creator updates",
       "text": "〰️Вторая карта:\n\nПредикт Spirit ❌\n1.75 live",
-      "image": "https://cdn4.telesco.pe/file/AavXPpORuX5LFMa2-lRtIKEK3olZJNg9S1u9OIrv3alaseQWeFjAEXHwMilL0Qg97mE9ssnK5l6v7p6MDnP4FVTTXB1B5-5ajaPmyrB-RJdb-nC2aYX1whiMmxI5F2wD-crYQ35TkxE736RPm7NLRL7-cB6_4GKJ82hvexyiWJh1KHK0gM0bDvmUT8Bu3n05TsJZua2WwCqt9yNGFLam6VNeW1FfuN5PklYIuNpRaGkSDt_FE8Qt7Hh4PciZEwBhA-PpI21twe66XSXBcbOlmZu4sMY4sRbRJHs9oRRPv6iZ0lqgVyqbLVsQcviOQ4spETZIJEdczkl4rGORJV3HmQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/XD3LpGzZ_7ZFTdkZ6ZjtSo8Ks6_T-n_R9IwKl9Fd6GGRkGtokMDCR36OQ8lF_bNhFUhYPcy2g5MHpkjJTGNiqMMC_6_RBIfaDfSPE6tZi03jL2BaXWIc2NrcRBQavgqC30aRX27ePEKT0JPRMrjyA3P8g9_SKNjj4tK6Azxkm3Fd0ZTJw8c8EF_Vszay6QPTumVVA7ixu6p_mWVJ0OoL7enYCtkeK-DmjtToUSUg67QUVcexzJ6YBfCkAIw2jotThQO74W4PpbOxbDxpTegCJf46XWvCMzg5CRsCp6oSflOnaWyDOjzKmU04gtczcCvG2kwv4xrtj_pLKBjfccLf-w.jpg",
       "date": "2026-12-04T12:54:11+00:00",
-      "views": "16",
+      "views": "19",
       "url": "https://t.me/NaFunny/2249"
+    },
+    {
+      "id": "TonNewbie/3453",
+      "channel": "TonNewbie",
+      "channelTitle": "TonNewbie",
+      "channelIcon": "💎",
+      "channelDescription": "TON / GRAM, crypto news and market notes",
+      "text": "✈️Telegram представил новую страницу поддержки для пользователей, которые потеряли доступ к своим аккаунтам или стали жертвами взлома.\n\nВ отличие от стандартной формы обратной связи, новая страница предлагает пользователям пройти пошаговый опрос, основанный на их конкретной ситуации.\n\nЧтобы ускорить процесс восстановления аккаунта, Telegram рекомендует заполнить опрос, используя устройство и интернет-соединение, которые вы обычно используете для доступа к своему аккаунту.\n\nСтраница доступна по адресу: telegram.org/restore (http://telegram.org/restore)\n\n@TonNewbie (https://t.me/TonNewbie)",
+      "image": "https://cdn4.telesco.pe/file/Cmz3IUZ5HE7jlw_WHAWDyIxIE2b_4pBFYCq3EGMYf2HUhIcbT5e93u331nnPt6T8Bxt3ePnftx1Z-su_CemOJxuGREQB9BJeNuf9z0HxEGHhkScqmdYYW7O8fB2qhP3FM_kUQmE2reN85epdiZPBV6vWK0p0pSwGqMbXjkKhS_zw_OtpIcoGItmuFkh9kP9TXEHZ9Hng2yW3WWruImDJBMG6eSdlU9leUkgYc9qdUAHTmf7JMpmalBj7JMRnGhYaxvt7eEZxcxJnnOUWeOMM-9dnJLS6CgH7znafMkEGDQJi03mQvm2Z9Vrt6dC_ul0fF3ywv0mCbaH1tZvOUaLtnw.jpg",
+      "date": "2026-12-07T10:25:47+00:00",
+      "views": "847",
+      "url": "https://t.me/TonNewbie/3453"
     },
     {
       "id": "TonNewbie/3452",
@@ -41,20 +53,8 @@
       "text": "",
       "image": "https://cdn4.telesco.pe/file/Cmz3IUZ5HE7jlw_WHAWDyIxIE2b_4pBFYCq3EGMYf2HUhIcbT5e93u331nnPt6T8Bxt3ePnftx1Z-su_CemOJxuGREQB9BJeNuf9z0HxEGHhkScqmdYYW7O8fB2qhP3FM_kUQmE2reN85epdiZPBV6vWK0p0pSwGqMbXjkKhS_zw_OtpIcoGItmuFkh9kP9TXEHZ9Hng2yW3WWruImDJBMG6eSdlU9leUkgYc9qdUAHTmf7JMpmalBj7JMRnGhYaxvt7eEZxcxJnnOUWeOMM-9dnJLS6CgH7znafMkEGDQJi03mQvm2Z9Vrt6dC_ul0fF3ywv0mCbaH1tZvOUaLtnw.jpg",
       "date": "2026-12-04T06:51:31+00:00",
-      "views": "1.03K",
+      "views": "1.56K",
       "url": "https://t.me/TonNewbie/3452"
-    },
-    {
-      "id": "TonNewbie/3451",
-      "channel": "TonNewbie",
-      "channelTitle": "TonNewbie",
-      "channelIcon": "💎",
-      "channelDescription": "TON / GRAM, crypto news and market notes",
-      "text": "Улыбнуло=))\nКак есть 😃\n\nhttps://t.me/boltgod/2797\n\n@TonNewbie (https://t.me/TonNewbie)",
-      "image": "https://cdn4.telesco.pe/file/tUDMDbw6xzbMU5G0paivJdlHbjDRwcPeiixCAZztKl9a5BtRbi52CH4R2Xx53EvHV8_At9r7MioJ0fbA3JKEUc9mTVT1twJ8ZigVKBqV8Qxv3FPzdtbRnUCt4dKyyOL5BqtJKb4n_v-Xx96tdLmMXQs9rP_tBw3QmEVHfPnPrErB7MJk47LLCfHgnvve3eEnIWl8cLfRE8xA2qJD1sAS-FekDY6V7H9xSs4lO9Gq1u821Vs5iqvdlfacHi1FUhHnuhcfF7bRxBbrpQkajIR_5l4DLKwe_beTf9fAn8cEyo_gCjunT9j-J6CjVnq63xZp72tDsBjZRZykkC4HgdBYXQ",
-      "date": "2026-12-03T05:01:08+00:00",
-      "views": "1.22K",
-      "url": "https://t.me/TonNewbie/3451"
     }
   ],
   "errors": []
