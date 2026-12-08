@@ -1,6 +1,6 @@
 {
   "version": "2.0-feed-engine",
-  "updatedAt": "2026-12-08T19:55:55.651Z",
+  "updatedAt": "2026-12-08T20:56:21.855Z",
   "source": "t.me/s public channel pages",
   "limitPerChannel": 2,
   "channels": [
@@ -41,7 +41,7 @@
       "text": "✈️Telegram представил новую страницу поддержки для пользователей, которые потеряли доступ к своим аккаунтам или стали жертвами взлома.\n\nВ отличие от стандартной формы обратной связи, новая страница предлагает пользователям пройти пошаговый опрос, основанный на их конкретной ситуации.\n\nЧтобы ускорить процесс восстановления аккаунта, Telegram рекомендует заполнить опрос, используя устройство и интернет-соединение, которые вы обычно используете для доступа к своему аккаунту.\n\nСтраница доступна по адресу: telegram.org/restore (http://telegram.org/restore)\n\n@TonNewbie (https://t.me/TonNewbie)",
       "image": "https://cdn4.telesco.pe/file/K6miZ64sROW-LTCbhdOuLW9I63Uo2NS42KNWJ7vla3vAtIRF0CthzSsjExcRlcTb3k4qDsO8JU1upbvDmRYyfJ1Dien3AO-e0VsSotz6jQRHxkinFBONh3xOPrVT67QMUiVBg4GQlD3pc8VDeJbEhMMyK4WcPWKX64s54drD13aYUJroFzT125iN5uBX_FOdMpDL8gaYbYvum9pFUqYcThLOAUOJunIMO_LFG-8dcNIsNOJiSjXC7oqgDvFQ8MPc1w8-iGRUk1kosg7HVlh4mJs3zd3enK4gQHnTBs0qZDXJ9MQpphef6wErt1pBp_I2tocR3ueCBuwUAJ7cH_DyTg.jpg",
       "date": "2026-12-07T10:25:47+00:00",
-      "views": "981",
+      "views": "989",
       "url": "https://t.me/TonNewbie/3453"
     },
     {
@@ -53,7 +53,7 @@
       "text": "",
       "image": "https://cdn4.telesco.pe/file/K6miZ64sROW-LTCbhdOuLW9I63Uo2NS42KNWJ7vla3vAtIRF0CthzSsjExcRlcTb3k4qDsO8JU1upbvDmRYyfJ1Dien3AO-e0VsSotz6jQRHxkinFBONh3xOPrVT67QMUiVBg4GQlD3pc8VDeJbEhMMyK4WcPWKX64s54drD13aYUJroFzT125iN5uBX_FOdMpDL8gaYbYvum9pFUqYcThLOAUOJunIMO_LFG-8dcNIsNOJiSjXC7oqgDvFQ8MPc1w8-iGRUk1kosg7HVlh4mJs3zd3enK4gQHnTBs0qZDXJ9MQpphef6wErt1pBp_I2tocR3ueCBuwUAJ7cH_DyTg.jpg",
       "date": "2026-12-04T06:51:31+00:00",
-      "views": "1.65K",
+      "views": "1.66K",
       "url": "https://t.me/TonNewbie/3452"
     }
   ],
