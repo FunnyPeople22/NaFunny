@@ -1,6 +1,6 @@
 {
   "version": "2.0-feed-engine",
-  "updatedAt": "2026-12-27T19:17:56.390Z",
+  "updatedAt": "2026-12-27T20:10:13.666Z",
   "source": "t.me/s public channel pages",
   "limitPerChannel": 2,
   "channels": [
@@ -41,7 +41,7 @@
       "text": "А вы уже улучшили свои 🎁?\n\n@TonNewbie (https://t.me/TonNewbie)",
       "image": "https://cdn4.telesco.pe/file/IM2vAxzRhHFMlDHaBmBXmALImPyNNAB-kHze4pwwUr2kjJZVPgTq_1BmnLrX__qfq3vq9MEpcX7QO6IEa9MilSRCBaMQihHAlbZ9MP83_vIforBXT3DXPTx4o5y6qQcCtKXorzAVhcvVXj5YmCJfXXtnsDdoYm12RnvArTCEgv2OfCgmJ0Sz5_EmWXWOP1S5N8DLYUD8fo4UV7QprgBDl8W-ruXNPknFdT9Gh6kf-g8hzFc7cX07X3f_yxuHbJuwR2k0v2WutUCuydb4ZMkTqyGt0xLU32VyP7UNnm0yg5-RbiSRER6bmEsCRYFaPosHdUG7SgWs5EwJQPBbXqpX6g",
       "date": "2026-12-27T11:29:22+00:00",
-      "views": "685",
+      "views": "699",
       "url": "https://t.me/TonNewbie/3466"
     },
     {
@@ -53,7 +53,7 @@
       "text": "💎TON: закат эпохи или last chance на перерождение?  Кажется, мы подошли к интересному, но одновременно неоднозначному этапу развития экосистемы TON/GRAM. Последние вести (особенно заявление Макосова) заставляют задуматься: что вообще происходит с блокчейном…\n\n💎Gram Foundation 2.0: 248млн GRAM и один приватный ключ?\n\n10 декабря мы уже предположили (https://t.me/TonNewbie/3455), что на опубликованный кошелёк для пожертвований от президента GF 2.0 Steve Yun с высокой вероятностью поступят средства от тех самых «ранних майнеров».\n\n23 декабря ✈️PD отправил (https://tonviewer.com/transaction/d503b38ada398ee62ace1d1dd4294af46ba6e5ae7f62f91c3aad31a12038ac48) 50 000💎GRAM на официальный кошелёк фонда с комментарием: Donation to GRAM Foundation.\nИ уже на следующий день (24 декабря) на тот же кошелёк поступили ещё 248,222,655💎GRAM от TON Ecosystem Reserve.\nПрактически весь баланс резерва оказался переведён на кошелёк GF. На исходном адресе осталось всего 1,66 GRAM\n\nПо итогу имеем следующий рейтинг:\n🔵TON Ecosystem Reserve - 248,223,655💎GRAM\n🔵Павел Дуров - 50,000💎GRAM\n🔵Донаты от коммьюнити - около 21,448💎GRAM\n\nМы задавались вопросом: готовы ли те самые \"ранние майнеры\" направить часть своих миллионов на поддержку нового фонда? Ведь сообщество уже однажды располагало огромными ресурсами, а теперь ему снова предлагают участвовать в финансировании развития экосистемы.\nВ итоге крупнейший финансовый приток произошёл не благодаря массовой поддержке ранних майнеров, а за счёт перемещения уже существовавших ресурсов TON Ecosystem Reserve.\n\nПомните, мы рассуждали (https://t.me/TonNewbie/3455) о прозрачности управления и распределении средств?\nТак вот, согласно анализу CertiK, кошелёк GF использует стандартную схему с одной подписью. То есть для подтверждения транзакции достаточно одной подписи соответствующим приватным ключом.\nМУЛЬТИСИГА НЕТ.\nИными словами, публично наблюдаемая ончейн модель не требует подписи транзакции несколькими независимыми подписантами.\n\nРебят, мы говорим о кошельке, на котором теперь находятся сотни миллионов 💎GRAM. И всё это - без публично реализованного мультисиг-контроля. Что за жесть))\nНе дай бог кому-нибудь из ответственных лиц клацнуть не туда, открыть какую-нибудь фишинг ссылку или попасться на другую распространённую крипторазводку🩰\n\nКонечно, отсутствие мультисига само по себе не доказывает, что приватный ключ находится у одного конкретного человека или что внутри фонда нет дополнительных процедур согласования. Но с точки зрения публичной модели безопасности это определённо заставляет задуматься.\n\nТекущий баланс кошелька (https://gram.org/address/UQDrU12Iu-MXm8awLDnglzPm2tKkzorUdnrybPLj6PxLADUz) GF 2.0:\n248,295,616.722139651💎GRAM (≈ $179,544,231.04)\n\n@TonNewbie (https://t.me/TonNewbie)",
       "image": "https://cdn4.telesco.pe/file/YGec47_5lCKuQSI9nrHPJYXQJpsC7-tc-1UdMPoUzAx2SY4mimALLDFalgZiYZEby6ObgD9ddLq7GPINQbGN1wzXKVtqL7VNN6LnSbfxifXUsAkfLfYGCt5216TYB-1BcaqK7MIX6odK6M-vgi9RrzGTPQtX5DPRIqdhqUqJdnIOOTRYNE0tLwq5qZBcIqzDbmqQwa7-CPolXdWJhNd7XlIwckMFVVTFaYDgKcnsVHwhxdHoUkJGESa2Nc5nk73hdCyfslXHaKvhGPeh7Hn91LbrAiCoK4HiTSffAjnvpWrOsuaV2psZChmWgAHR6Lv3l-F0xUhI9ijPnBqKcP1kng.jpg",
       "date": "2026-12-27T06:44:38+00:00",
-      "views": "968",
+      "views": "981",
       "url": "https://t.me/TonNewbie/3465"
     }
   ],
