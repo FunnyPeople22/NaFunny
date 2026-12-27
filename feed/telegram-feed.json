@@ -1,6 +1,6 @@
 {
   "version": "2.0-feed-engine",
-  "updatedAt": "2026-12-27T08:39:47.163Z",
+  "updatedAt": "2026-12-27T14:56:06.878Z",
   "source": "t.me/s public channel pages",
   "limitPerChannel": 2,
   "channels": [
@@ -15,7 +15,7 @@
       "channelIcon": "🎮",
       "channelDescription": "Streams, community and creator updates",
       "text": "",
-      "image": "https://cdn4.telesco.pe/file/uZ2BQWdi0D7fRP8l9Vd5xFxrf9iOPjoVKCWk5Fb3cr7Er1HtMWOGKim_VvWHPxu94gTzkWlQ9VoYDG4g7bY0KTQYf5glB157spd8HW83y0LfDMuJOWl9sxrQqdjkXr7uTxQ2g4IKswkrCCIHAyZQbEX59ApXZOGvxIDzYYyim3USjqCaly8jzKIxMgg_yhut92amxIKHhgDiGQHdOfnNRPGajkpNwRPCLoYc3-ScPPPHHet5cy8L2N6_koBYQpomxy3EPoBRhyOBKSs7C4865lrqgtm7VYYqgKwZ5jaKORxN7e4OtSq2O21fjLrxAwrTL6rSsWkyBnU0FXH3sWQ3mQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/RLgHr8-QDOlQFFdE4wUXDANtLI5jG45rVQstrD3Vzmss7rCfZMm3ILLEyW2DTNJTcH6Vl2rw1qFSdRQ98AeosNUELmvz8qMFuFzDNfRsnGWx6RGXV7wFgQ84RevruRG4iGkuozNtVksqtmBnFFvpT10Yw-LxkbVTvdnD-Q5JgyAbeST514Urrx-nRoVTPjlrLGbUC_MRnVHo7Zc-lWR5_QGXoyF7cjB6vIx4rEWLBfHvuFVkO-0DdLLmnFL084yfW9j4dDq7AMpANaXItxbBcvKll7E2A3klhx-jNQW1AVyGUFEMSrxHnwuRp6s8OOEbTu4WJEh7yiYt-aFEvfRzuA.jpg",
       "date": "2026-12-07T09:01:54+00:00",
       "views": "42",
       "url": "https://t.me/NaFunny/2252"
@@ -27,10 +27,22 @@
       "channelIcon": "🎮",
       "channelDescription": "Streams, community and creator updates",
       "text": "〰️Вторая карта:\n\nПредикт Spirit ❌\n1.75 live",
-      "image": "https://cdn4.telesco.pe/file/HD9ekFIh6mDgsgay-_6vYGFZltP7CpDZijY6_bJ1B0wFJ-qoMDsZ4OJ9oaO1mCa75vKFyShw3B1Kww3dc07v8JEGybFugtXs_b5xixLFkClTvhTabn9K_P9ovlReHIqoy_02L6IzlU6nWXKF0zzw_NTelecDKgCx7QA3cHw94UmkTMO5epe6elldMDZvDs_okvVU8m6__vzqNZwidfloJmkk0g-XfdKJh9inLUOnjcofBGHoFJn3eo8JEeJ0wjdM7UfQJ35k8ZWV4CiZDen5Ww3h09sCBAnye4SYcj5H5aCpcNG4IFfZJZJlXVBR0z9ZkTZHgEbTygr7kzp5Iz4l8g.jpg",
+      "image": "https://cdn4.telesco.pe/file/AFlkKtiWivVk_lspc89_eGkC26xWFJWg7UcQ_SzSZ3FDi42KsqT_il9wiksInNJ53LeWpiKaIT2abYKo9nV-vewvHdkgJ_GBmkluFXmndqwuIKaBkkmY5GGbi6NB5j-eyE65VB6dXtyerFBmP_6W05KhDKp4L2yASVyiUSKX_1TNdGaLaindQUI3i6YmeW4kspJuHnoEHKT-m9bOVqwVqNsJbgii1RaCJvX7cMfLfv2AcCJ_jRSJuIjoThDpJRr9RZo4l1nXIL9e6yn9JcFWfOl3C47jIzbsfqDGLpEpPP5pgDDVfSrXpRex1pb-xxvMkj-8n17_NXvFCywBkYQylQ.jpg",
       "date": "2026-12-04T12:54:11+00:00",
       "views": "36",
       "url": "https://t.me/NaFunny/2249"
+    },
+    {
+      "id": "TonNewbie/3466",
+      "channel": "TonNewbie",
+      "channelTitle": "TonNewbie",
+      "channelIcon": "💎",
+      "channelDescription": "TON / GRAM, crypto news and market notes",
+      "text": "А вы уже улучшили свои 🎁?\n\n@TonNewbie (https://t.me/TonNewbie)",
+      "image": "https://cdn4.telesco.pe/file/IM2vAxzRhHFMlDHaBmBXmALImPyNNAB-kHze4pwwUr2kjJZVPgTq_1BmnLrX__qfq3vq9MEpcX7QO6IEa9MilSRCBaMQihHAlbZ9MP83_vIforBXT3DXPTx4o5y6qQcCtKXorzAVhcvVXj5YmCJfXXtnsDdoYm12RnvArTCEgv2OfCgmJ0Sz5_EmWXWOP1S5N8DLYUD8fo4UV7QprgBDl8W-ruXNPknFdT9Gh6kf-g8hzFc7cX07X3f_yxuHbJuwR2k0v2WutUCuydb4ZMkTqyGt0xLU32VyP7UNnm0yg5-RbiSRER6bmEsCRYFaPosHdUG7SgWs5EwJQPBbXqpX6g",
+      "date": "2026-12-27T11:29:22+00:00",
+      "views": "551",
+      "url": "https://t.me/TonNewbie/3466"
     },
     {
       "id": "TonNewbie/3465",
@@ -41,20 +53,8 @@
       "text": "💎TON: закат эпохи или last chance на перерождение?  Кажется, мы подошли к интересному, но одновременно неоднозначному этапу развития экосистемы TON/GRAM. Последние вести (особенно заявление Макосова) заставляют задуматься: что вообще происходит с блокчейном…\n\n💎Gram Foundation 2.0: 248млн GRAM и один приватный ключ?\n\n10 декабря мы уже предположили (https://t.me/TonNewbie/3455), что на опубликованный кошелёк для пожертвований от президента GF 2.0 Steve Yun с высокой вероятностью поступят средства от тех самых «ранних майнеров».\n\n23 декабря ✈️PD отправил (https://tonviewer.com/transaction/d503b38ada398ee62ace1d1dd4294af46ba6e5ae7f62f91c3aad31a12038ac48) 50 000💎GRAM на официальный кошелёк фонда с комментарием: Donation to GRAM Foundation.\nИ уже на следующий день (24 декабря) на тот же кошелёк поступили ещё 248,222,655💎GRAM от TON Ecosystem Reserve.\nПрактически весь баланс резерва оказался переведён на кошелёк GF. На исходном адресе осталось всего 1,66 GRAM\n\nПо итогу имеем следующий рейтинг:\n🔵TON Ecosystem Reserve - 248,223,655💎GRAM\n🔵Павел Дуров - 50,000💎GRAM\n🔵Донаты от коммьюнити - около 21,448💎GRAM\n\nМы задавались вопросом: готовы ли те самые \"ранние майнеры\" направить часть своих миллионов на поддержку нового фонда? Ведь сообщество уже однажды располагало огромными ресурсами, а теперь ему снова предлагают участвовать в финансировании развития экосистемы.\nВ итоге крупнейший финансовый приток произошёл не благодаря массовой поддержке ранних майнеров, а за счёт перемещения уже существовавших ресурсов TON Ecosystem Reserve.\n\nПомните, мы рассуждали (https://t.me/TonNewbie/3455) о прозрачности управления и распределении средств?\nТак вот, согласно анализу CertiK, кошелёк GF использует стандартную схему с одной подписью. То есть для подтверждения транзакции достаточно одной подписи соответствующим приватным ключом.\nМУЛЬТИСИГА НЕТ.\nИными словами, публично наблюдаемая ончейн модель не требует подписи транзакции несколькими независимыми подписантами.\n\nРебят, мы говорим о кошельке, на котором теперь находятся сотни миллионов 💎GRAM. И всё это - без публично реализованного мультисиг-контроля. Что за жесть))\nНе дай бог кому-нибудь из ответственных лиц клацнуть не туда, открыть какую-нибудь фишинг ссылку или попасться на другую распространённую крипторазводку🩰\n\nКонечно, отсутствие мультисига само по себе не доказывает, что приватный ключ находится у одного конкретного человека или что внутри фонда нет дополнительных процедур согласования. Но с точки зрения публичной модели безопасности это определённо заставляет задуматься.\n\nТекущий баланс кошелька (https://gram.org/address/UQDrU12Iu-MXm8awLDnglzPm2tKkzorUdnrybPLj6PxLADUz) GF 2.0:\n248,295,616.722139651💎GRAM (≈ $179,544,231.04)\n\n@TonNewbie (https://t.me/TonNewbie)",
       "image": "https://cdn4.telesco.pe/file/YGec47_5lCKuQSI9nrHPJYXQJpsC7-tc-1UdMPoUzAx2SY4mimALLDFalgZiYZEby6ObgD9ddLq7GPINQbGN1wzXKVtqL7VNN6LnSbfxifXUsAkfLfYGCt5216TYB-1BcaqK7MIX6odK6M-vgi9RrzGTPQtX5DPRIqdhqUqJdnIOOTRYNE0tLwq5qZBcIqzDbmqQwa7-CPolXdWJhNd7XlIwckMFVVTFaYDgKcnsVHwhxdHoUkJGESa2Nc5nk73hdCyfslXHaKvhGPeh7Hn91LbrAiCoK4HiTSffAjnvpWrOsuaV2psZChmWgAHR6Lv3l-F0xUhI9ijPnBqKcP1kng.jpg",
       "date": "2026-12-27T06:44:38+00:00",
-      "views": "408",
+      "views": "881",
       "url": "https://t.me/TonNewbie/3465"
-    },
-    {
-      "id": "TonNewbie/3464",
-      "channel": "TonNewbie",
-      "channelTitle": "TonNewbie",
-      "channelIcon": "💎",
-      "channelDescription": "TON / GRAM, crypto news and market notes",
-      "text": "Юридическая фирма, представляющая ✈️PD во Франции, была взломана (https://x.com/microdamus/status/2137063154739777897) группой Anubis.\n\n😺Хакеры угрожают опубликовать документы до 29 декабря.\n\n@TonNewbie (https://t.me/TonNewbie)",
-      "image": "https://cdn4.telesco.pe/file/UM4YDZBTettzTDhnAxd2Ma_F1XIcbWM28Hv9t6DoEvyYHpefNut6Sygn9339JFnLq-6GYLybxwHN0aCTJh7llCDNh6Cj-0BBUI5IkI6zXgEqhuP1m8Pzq8lZA0Wt0LfuuBMrOaDFmpZEAMqFPm9iDOfGEAwK493nOcnt_DG0xNTxzVszGmXoKNxCxo7uEku1dS-NluUSmDxB_fyvbZmNdd047QQBlR8Az47lXwv3jjLCnOFkDj4BpvcEw19hgWkpLCzTy-dj3Ye3pzJ32GvRoRoGa8QqT-TuKbLEO7zHUCGG-5cTmKpth8vVVc_Oq6tcv8aMi9t0pzsL4UeuGBrOJg.jpg",
-      "date": "2026-12-27T06:19:55+00:00",
-      "views": "470",
-      "url": "https://t.me/TonNewbie/3464"
     }
   ],
   "errors": []
